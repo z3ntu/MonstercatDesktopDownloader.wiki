@@ -9,4 +9,4 @@ Install both Python (be sure to tick/install `pip`!) and PyQt5.
 
 Afterwards open cmd.exe (as administrator) and type `pip install requests`.
 
-Then you should be able to launch desktopdownloader.py from the directory you downloaded MonstercatDesktopDownloader!
+Then you should be able to launch `desktopdownloader.py` from the directory you downloaded MonstercatDesktopDownloader!
